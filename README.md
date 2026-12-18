@@ -7,6 +7,10 @@
 ## Description
 Outils pratiques de gestion pour les communautés religieuses.
 
+## Guide disponible
+
+[Rechercher des ressources sur les religions et spiritualités](docs/RECHERCHER-RESSOURCES.md) : méthode documentaire, sources et protection de la vie privée.
+
 ## Domaines / Métiers / Consoles concernés
 - Communautés religieuses
 - responsables et bénévoles
@@ -21,7 +25,7 @@ Outils pratiques de gestion pour les communautés religieuses.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide documentaire disponible; les outils de gestion restent prévus.
 
 ## Classement et suivi
 
@@ -43,5 +47,5 @@ Outils pratiques de gestion pour les communautés religieuses.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le guide ci-dessus est disponible; les fonctionnalités listées restent prévues.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
